@@ -1,0 +1,40 @@
+{
+  "name": "@porokka/react-barcode-scanner",
+  "version": "1.0.0",
+  "description": "Zero-dependency barcode & QR code scanner for React/Next.js. Camera-based EAN-13, UPC-A, Code128, and QR Code decoder with React hooks.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "barcode",
+    "scanner",
+    "qr-code",
+    "ean-13",
+    "upc-a",
+    "code128",
+    "react",
+    "nextjs",
+    "camera",
+    "typescript"
+  ],
+  "author": "Poro-IT OÜ <info@poro-it.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/porokka/react-barcode-scanner"
+  },
+  "homepage": "https://www.poro-it.com/products",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^18",
+    "typescript": "^5"
+  }
+}
